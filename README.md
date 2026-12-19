@@ -172,6 +172,7 @@ Filtered for primary feasibility. Omitted: security/hacking, advanced robotics, 
 - **[Raspberry Pi micro:bit Projects](https://projects.raspberrypi.org/en/projects?hardware%5B%5D=microbit)** - Excellent primary-pitched projects from the Raspberry Pi Foundation.
 - **[Tinkercademy Projects](https://tinkercademy.com/microbit)** - Tinker Kit-based projects.
 - **[Saturday Science & BBC micro:bits](https://saturdayscience.org/bbc-microbit/)** - Practical science/engineering projects.
+- **[Who stole the last digit?](https://github.com/blackravenai/circuit-quest-breadboard-lab/tree/main/pass-the-blink/code-club)** - Use two pencils to act out a micro:bit display, then fix one line of Python so a partner can tell 100 from 101.
 
 ---
 
